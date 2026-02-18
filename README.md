@@ -31,6 +31,6 @@ python3 -m http.server 8000
 - 名字、关于我、联系链接：在 `index.html` 里改。
 - 颜色、字体等：在 `styles.css` 顶部的 `:root` 里改变量。
 
-## 部署
+## 部署到 GitHub + Vercel（获得 xxx.vercel.app 网址）
 
-把整个文件夹上传到 GitHub Pages、Vercel、Netlify 等静态托管即可。
+已写好分步说明，请直接看 **[DEPLOY.md](./DEPLOY.md)**，按顺序：在 GitHub 建仓 → 推送代码 → 在 Vercel 里导入仓库并部署即可。
